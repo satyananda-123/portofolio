@@ -1,0 +1,229 @@
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  background: #f7f7f7;
+  color: #222;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 40px 0 60px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.8rem;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin: 10px 0 0 0;
+  font-size: 1.2rem;
+  color: #aaa;
+}
+
+nav {
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #222;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #0078ff;
+}
+
+section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #0078ff;
+}
+
+.about {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #0078ff;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  padding: 25px;
+  transition: transform 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
+.project-card h3 {
+  margin-top: 0;
+  color: #222;
+}
+
+.project-card p {
+  color: #555;
+}
+
+.contact-details {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  font-size: 1.1rem;
+}
+
+.school-section,
+.results-section {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  margin-bottom: 30px;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.results-table th,
+.results-table td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.results-table th {
+  background: #f0f8ff;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 0 20px 0;
+  color: #888;
+  background: #f1f1f1;
+  margin-top: 60px;
+  font-size: 1rem;
+}
+
+@media (max-width: 700px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about img {
+    margin-bottom: 20px;
+  }
+
+  .school-section,
+  .results-section,
+  .contact-details {
+    padding: 18px;
+  }
+}
+
+.skills-section {
+  text-align: center;
+  background: #f7f7f7;
+}
+.skills-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.skills-section p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 40px;
+}
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  justify-items: center;
+  align-items: stretch;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.skill-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  padding: 20px;
+  width: 90%;
+  min-width: 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.skill-icon {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.progress-bar {
+  background: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  height: 10px;
+  margin: 10px 0;
+}
+.progress {
+  height: 100%;
+  border-radius: 5px;
+}
+@media (max-width: 900px) {
+  .skills-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+  .skill-card {
+    width: 100%;
+  }
+}
