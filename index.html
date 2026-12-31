@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satyananda Sahoo | Full-Stack Developer Portfolio</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Portfolio of Satyananda Sahoo, Java Full-Stack Developer skilled in Java, Spring Boot, JavaScript, SQL, and DevOps. Explore interactive projects and booking simulator.">
+    <meta name="keywords" content="Satyananda Sahoo, Full Stack Developer, Java, Spring Boot, Web Developer Portfolio, Ticket Booking System, Glassmorphic Design">
+    <meta name="author" content="Satyananda Sahoo">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Satyananda Sahoo | Java Full-Stack Developer Portfolio">
+    <meta property="og:description" content="Explore the interactive full-stack glassmorphic portfolio of Satyananda Sahoo. Featuring a live Ticket Booking Simulator.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons for premium iconography -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Glow follower (Dynamic Background Effect) -->
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation Header -->
+    <nav id="main-nav">
+        <a href="#home" class="logo">STS<span> Portfolio</span></a>
+        
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Journey</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+        <div class="menu-toggle" id="mobile-menu" aria-label="Toggle mobile menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="reveal-text">Welcome To My <span class="gradient-text">Portfolio</span></h1>
+            <p class="hero-subtitle typing-container">I am a <span id="typing-text"></span></p>
+            <p class="hero-desc">
+                Specializing in building scalable enterprise backends with Spring Boot, robust relational database structures, and modern, highly interactive user experiences.
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">
+                    <span>My Projects</span>
+                    <i data-lucide="play"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Get In Touch</span>
+                    <i data-lucide="mail"></i>
+                </a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I am <strong>Satyananda Sahoo</strong>, a computer science undergraduate and passionate <strong>Java Full-Stack Developer</strong> based in Baleswar, Odisha. Currently pursuing my B.Tech in Computer Science (2023-2027) at Gandhi Institute For Education And Technology, Bhubaneswar.
+                    </p>
+                    <p>
+                        I specialize in translating complex logical problems into structured, scalable backends. Through my internships at EduSkills Academy in <strong>Java Full Stack Development</strong> and <strong>SQL/DBMS</strong>, I have honed my expertise in designing REST APIs, security rules, and relational schemas.
+                    </p>
+                    <p>
+                        My philosophy is to write code that is clean, modular, and optimized for performance while maintaining responsive, beautiful layouts on the frontend.
+                    </p>
+                    
+                    <!-- Stats Grid -->
+                    <div class="quick-stats-grid">
+                        <div class="stat-box">
+                            <div class="stat-num">8.0</div>
+                            <div class="stat-label">B.Tech CGPA</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-num">2+</div>
+                            <div class="stat-label">Internship Paths</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-num">1</div>
+                            <div class="stat-label">Production Platform</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info Cards -->
+                <div class="about-info-card glass-card">
+                    <h3 class="card-heading">Contact Details</h3>
+                    <ul class="info-list">
+                        <li>
+                            <i data-lucide="map-pin" class="info-icon"></i>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Baleswar, Odisha, India</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i data-lucide="mail" class="info-icon"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:satyanandasahoo796@gmail.com">satyanandasahoo796@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i data-lucide="phone" class="info-icon"></i>
+                            <div>
+                                <strong>Phone</strong>
+                                <a href="tel:+919668614660">+91 9668614660</a>
+                            </div>
+                        </li>
+                        <li>
+                            <svg class="info-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect width="4" height="12" x="2" y="9"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <a href="https://www.linkedin.com/in/satyananda-sahoo" target="_blank" rel="noopener noreferrer">linkedin.com/in/satyananda-sahoo</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">My <span>Skills</span></h2>
+            
+            <div class="skills-tabs">
+                <button class="skills-tab-btn active" data-category="all">All</button>
+                <button class="skills-tab-btn" data-category="languages">Languages</button>
+                <button class="skills-tab-btn" data-category="backend">Backend</button>
+                <button class="skills-tab-btn" data-category="frontend">Frontend</button>
+                <button class="skills-tab-btn" data-category="database">Databases</button>
+                <button class="skills-tab-btn" data-category="devops">DevOps & Tools</button>
+            </div>
+
+            <div class="skills-grid" id="skills-grid">
+                <!-- Java -->
+                <div class="skill-card glass-card" data-category="languages">
+                    <div class="skill-header">
+                        <i data-lucide="code-2" class="skill-icon"></i>
+                        <span class="skill-badge">Languages</span>
+                    </div>
+                    <h4>Java</h4>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="skill-card glass-card" data-category="languages">
+                    <div class="skill-header">
+                        <i data-lucide="braces" class="skill-icon"></i>
+                        <span class="skill-badge">Languages</span>
+                    </div>
+                    <h4>JavaScript</h4>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+
+                <!-- SQL -->
+                <div class="skill-card glass-card" data-category="languages">
+                    <div class="skill-header">
+                        <i data-lucide="database" class="skill-icon"></i>
+                        <span class="skill-badge">Languages</span>
+                    </div>
+                    <h4>SQL</h4>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+
+                <!-- Spring Boot -->
+                <div class="skill-card glass-card" data-category="backend">
+                    <div class="skill-header">
+                        <i data-lucide="layers" class="skill-icon"></i>
+                        <span class="skill-badge">Backend</span>
+                    </div>
+                    <h4>Spring Boot</h4>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 85%;"></div>
+                    </div>
+                </div>
+
+                <!-- Spring Security -->
+                <div class="skill-card glass-card" data-category="backend">
+                    <div class="skill-header">
+                        <i data-lucide="shield-check" class="skill-icon"></i>
+                        <span class="skill-badge">Backend</span>
+                    </div>
+                    <h4>Spring Security & MVC</h4>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+
+                <!-- Bootstrap -->
+                <div class="skill-card glass-card" data-category="frontend">
+                    <div class="skill-header">
+                        <i data-lucide="layout" class="skill-icon"></i>
+                        <span class="skill-badge">Frontend</span>
+                    </div>
+                    <h4>Bootstrap 5</h4>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+
+                <!-- MySQL -->
+                <div class="skill-card glass-card" data-category="database">
+                    <div class="skill-header">
+                        <i data-lucide="server" class="skill-icon"></i>
+                        <span class="skill-badge">Databases</span>
+                    </div>
+                    <h4>MySQL / Relational DBMS</h4>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 80%;"></div>
+                    </div>
+                </div>
+
+                <!-- Git -->
+                <div class="skill-card glass-card" data-category="devops">
+                    <div class="skill-header">
+                        <i data-lucide="git-branch" class="skill-icon"></i>
+                        <span class="skill-badge">DevOps & Cloud</span>
+                    </div>
+                    <h4>Git & GitHub</h4>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 75%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects / Simulator Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">My <span>Projects</span></h2>
+            
+            <div class="project-info-card glass-card mb-8">
+                <div class="project-tags">
+                    <span class="tag">Spring Boot</span>
+                    <span class="tag">Java</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">Maven</span>
+                    <span class="tag">Spring Security</span>
+                    <span class="tag">Bootstrap</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+                <h3 class="project-title-large">Ticket Booking System For Events</h3>
+                <p class="project-desc-large">
+                    A web-based event reservation platform supporting secure ticket procurement, roles-based authorization dashboard (Admin/Organizer/User), and optimized database mapping for transaction logs. Below, you can test a fully responsive client-side database simulation matching this backend engine.
+                </p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">My <span>Journey</span></h2>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item" data-side="left">
+                    <div class="timeline-dot"><i data-lucide="briefcase"></i></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-date">Jan 2026 - Mar 2026</span>
+                        <h3>Java Full Stack Developer Intern</h3>
+                        <h4 class="text-accent">EduSkills Academy</h4>
+                        <ul class="timeline-bullets mt-4">
+                            <li>Developed backend REST APIs using Spring Boot for event applications, handling user details and transactional flows.</li>
+                            <li>Applied SQL and DBMS schemas to model database tables and manage connections efficiently.</li>
+                            <li>Created responsive frontend modules using HTML, CSS, JavaScript, and Bootstrap grid systems.</li>
+                            <li>Gained hands-on experience in full-stack architecture design patterns.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item" data-side="right">
+                    <div class="timeline-dot"><i data-lucide="graduation-cap"></i></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-date">2023 - 2027</span>
+                        <h3>B.Tech in Computer Science</h3>
+                        <h4 class="text-accent">Gandhi Institute For Education And Technology</h4>
+                        <p class="timeline-text">Bhubaneswar, Odisha</p>
+                        <p class="timeline-text font-bold">CGPA: 8.0 / 10.0</p>
+                        <p class="timeline-text mt-4">
+                            Focusing on Core Java OOPs, Object-Oriented Analysis, Relational Database Management Systems (RDBMS), Operating Systems, and Distributed Computing.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item" data-side="left">
+                    <div class="timeline-dot"><i data-lucide="school"></i></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-date">2021 - 2023</span>
+                        <h3>12th - Council of Higher Secondary Education Odisha</h3>
+                        <h4 class="text-accent">Nist Higher Secondary School</h4>
+                        <p class="timeline-text">Baleswar, Odisha | Percentage: 56%</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 4 -->
+                <div class="timeline-item" data-side="right">
+                    <div class="timeline-dot"><i data-lucide="award"></i></div>
+                    <div class="timeline-card glass-card">
+                        <span class="timeline-date">Completed 2021</span>
+                        <h3>10th - Board of Secondary Education Odisha</h3>
+                        <h4 class="text-accent">Nishamani Girls Nodal High School</h4>
+                        <p class="timeline-text">Pratappur, Baleswar, Odisha | Percentage: 79%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact <span>Me</span></h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's collaborate on Java projects!</h3>
+                    <p class="contact-desc">
+                        I am currently open to full-stack developer internships, contract technical writing, or graduate positions. Use the interface to dispatch your details straight to my H2 memory table!
+                    </p>
+                    
+                    <div class="direct-contact-methods">
+                        <div class="contact-method-card">
+                            <i data-lucide="mail" class="method-icon"></i>
+                            <div>
+                                <span class="method-title">Email Me</span>
+                                <a href="mailto:satyanandasahoo796@gmail.com" class="method-link">satyanandasahoo796@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-method-card">
+                            <i data-lucide="phone" class="method-icon"></i>
+                            <div>
+                                <span class="method-title">Call Me</span>
+                                <a href="tel:+919668614660" class="method-link">+91 9668614660</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modern Glassmorphism Contact Form -->
+                <div class="contact-form-container glass-card">
+                    <form id="contact-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" class="sim-input" placeholder="e.g. name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-company">Company (Optional)</label>
+                            <input type="text" id="contact-company" class="sim-input" placeholder="e.g. EduSkills">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" class="sim-input" placeholder="e.g. name@gmail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Your Message</label>
+                            <textarea id="contact-message" class="sim-input text-area" placeholder="Write your letter here..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block" id="btn-send-letter">
+                            <span>Submit Message</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+
+                    <!-- Success State -->
+                    <div class="letter-success-overlay hidden" id="contact-success-state">
+                        <i data-lucide="check-circle" class="success-env-icon"></i>
+                        <h4 class="success-heading-classical">Message Dispatched!</h4>
+                        <p class="success-desc-classical">
+                            Your payload was successfully saved. Feel free to view the SQL logs console under the project simulator to verify the database insertion command.
+                        </p>
+                        <button type="button" class="btn btn-secondary mt-4" id="btn-reset-contact">
+                            Write Another Message
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="#home" class="footer-logo">Satyananda<span> Sahoo</span></a>
+            <p class="footer-tagline">Java Full-Stack Developer | B.Tech CSE Student</p>
+            
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/satyananda-sahoo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect width="4" height="12" x="2" y="9"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="https://github.com/satyananda-123" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                    </svg>
+                </a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Satyananda Sahoo. All rights reserved.</p>
+                <p class="footer-fineprint">Inspired by Outfits glassmorphic themes. Built with raw HTML, CSS and JavaScript.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
